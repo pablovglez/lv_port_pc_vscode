@@ -23,6 +23,7 @@
 #include "lvgl/examples/lv_examples.h"
 #include "lvgl/demos/lv_demos.h"
 #include <SDL.h>
+#include "components/display_component.h"
 
 #include "hal/hal.h"
 
@@ -61,7 +62,7 @@ int main(int argc, char **argv)
   lv_init();
 
   /*Initialize the HAL (display, input devices, tick) for LVGL*/
-  sdl_hal_init(320, 480);
+  sdl_hal_init(240, 320);
 
   /* Run the default demo */
   /* To try a different demo or example, replace this with one of: */
@@ -69,7 +70,8 @@ int main(int argc, char **argv)
   /* - lv_demo_stress(); */
   /* - lv_example_label_1(); */
   /* - etc. */
-  lv_demo_widgets();
+  draw_content();
+  //lv_demo_widgets();
 
   while(1) {
     /* Periodically call the lv_task handler.
