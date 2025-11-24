@@ -7,3 +7,6 @@
 [submodule "FreeRTOS"]
 	path = FreeRTOS
 	url = https://github.com/FreeRTOS/FreeRTOS-Kernel.git
+[submodule "components/z_display_component"]
+	path = components/z_display_component
+	url = git@github.com:pablovglez/z_display_component.git
